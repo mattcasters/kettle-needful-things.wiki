@@ -12,7 +12,8 @@ Run `sh maitre.sh -h` to see the options list.
 
 
 ***
-```Usage: <main class> [-acdghjmotx] [-f=<filename>] [-l=<level>]
+```
+Usage: <main class> [-acdghjmotx] [-f=<filename>] [-l=<level>]
                     [-q=<queryDelay>] [-r=<runConfigurationName>]
                     [-s=<slaveServerName>] [-p=<parameters>[,
                     <parameters>...]]...
