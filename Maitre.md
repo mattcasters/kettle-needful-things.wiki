@@ -12,7 +12,7 @@ Run `sh maitre.sh -h` to see the options list.
 
 
 ***
-`Usage: <main class> [-acdghjmotx] [-f=<filename>] [-l=<level>]
+```Usage: <main class> [-acdghjmotx] [-f=<filename>] [-l=<level>]
                     [-q=<queryDelay>] [-r=<runConfigurationName>]
                     [-s=<slaveServerName>] [-p=<parameters>[,
                     <parameters>...]]...
@@ -38,4 +38,4 @@ Run `sh maitre.sh -h` to see the options list.
                           The slave server to run on
   -t, --transformation    Force execution of a transformation
   -x, --export            Export all resources and send it to the slave server
-`
+```
