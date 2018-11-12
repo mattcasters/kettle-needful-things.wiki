@@ -40,5 +40,5 @@ Usage: <main class> [-acdghjmotx] [-f=<filename>] [-l=<level>]
   -s, --slave=<slaveServerName>
                           The slave server to run on
   -t, --transformation    Force execution of a transformation
-  -x, --export            Export all resources and send it to the slave server
+  -x, --export            Export all resources and send them to the slave server
 ```
