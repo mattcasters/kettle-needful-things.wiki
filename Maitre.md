@@ -21,6 +21,8 @@ Usage: <main class> [-acdghjmotx] [-f=<filename>] [-l=<level>]
   -c, --clustered         Execute clustered on the specified slave server (the
                             master)
   -d, --dontwait          Do not wait until the remote job or transformation is done
+  -e, --environment=<environment>
+                          The name of the environment to use
   -f, --file=<filename>   The filename of the job or transformation to run
   -g, --remotelog         Write out the remote log of remote executions
   -h, --help              Displays this help message and quits.
