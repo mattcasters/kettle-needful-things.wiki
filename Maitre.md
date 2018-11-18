@@ -8,7 +8,7 @@ If you specify both a run configuration and other options (like slave), the spec
 
 Run `sh maitre.sh -h` to see the options list.
 
-**NOTE**: the -e (--environment) only works in combination with the Kettle Environment plugin.
+**NOTE**: the -e (--environment) only works in combination with the [Kettle Environment](https://github.com/mattcasters/kettle-environment) plugin.
 
 
 ***
