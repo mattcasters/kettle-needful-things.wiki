@@ -27,8 +27,7 @@ Usage: <main class> [-acdghjmotx] [-f=<filename>] [-l=<level>]
   -g, --remotelog         Write out the remote log of remote executions
   -h, --help              Displays this help message and quits.
   -j, --job               Force execution of a job
-  -l, --level=<level>     The debug level, one of NONE, MINIMAL, BASIC, DETAILED,
-                            DEBUG, ROWLEVEL
+  -l, --level=<level>     The debug level : None, Minimal, Basic, Detailed, Debug, Rowlevel (case insensitive)
   -m, --metrics           Gather metrics
   -o, --printoptions      Print the used options
   -p, --parameters=<parameters>[,<parameters>...]
